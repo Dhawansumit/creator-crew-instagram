@@ -1,130 +1,159 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Creator Crew for Instagram: your AI content team">
+</p>
 
-# Creator Crew for Instagram
+<p align="center">
+  <a href="#-get-started-in-60-seconds"><img src="https://img.shields.io/badge/Install-in%2060%20seconds-dd2a7b?style=for-the-badge" alt="Install in 60 seconds"></a>
+  <a href="#-see-it-work"><img src="https://img.shields.io/badge/See%20it-work-1f2330?style=for-the-badge" alt="See it work"></a>
+  <a href="#-meet-your-crew"><img src="https://img.shields.io/badge/Meet%20the-crew-1f2330?style=for-the-badge" alt="Meet the crew"></a>
+</p>
 
-**An AI content team for your Instagram, running inside Claude.**
+<p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-dd2a7b" alt="MIT">
+  <img src="https://img.shields.io/badge/Claude-skills-0f9d8a" alt="Claude skills">
+  <img src="https://img.shields.io/badge/API%20keys-none-2f6fe4" alt="No API keys">
+  <img src="https://img.shields.io/badge/language-any-6d4aff" alt="Any language">
+  <img src="https://img.shields.io/badge/tests-passing-22c55e" alt="Tests passing">
+</p>
 
-Twelve skills that plan your week, write Reels you can film in one take, check captions against what the feed actually shows, render carousels to images, handle comments and DMs, and learn from your own numbers. In your voice, in your language.
+<p align="center"><b>12 Claude skills that plan, write, check and improve your Instagram content.<br>
+In your voice. In your language. You approve everything, you post.</b></p>
 
-![License: MIT](https://img.shields.io/badge/license-MIT-6d4aff)
-![Claude skills](https://img.shields.io/badge/Claude-skills-0f9d8a)
-![No API keys](https://img.shields.io/badge/API%20keys-none-2f6fe4)
-![Any language](https://img.shields.io/badge/language-any-d93b62)
+<br>
 
-<img src="assets/crew-flow.svg" alt="How the Creator Crew Instagram agents work together" width="100%">
+## ✨ See it work
 
-</div>
+<p align="center"><img src="assets/demo.svg" width="100%" alt="The crew scoring hooks and checking a draft"></p>
 
-## Start here (2 minutes, no coding)
+<p align="center"><sub>Every score above is calculated by the toolkit that ships in this repo. Run it yourself and get the same numbers.</sub></p>
 
-**1. Install.** Pick whichever matches how you use Claude:
+## 🚀 Get started in 60 seconds
 
-| You use | Do this |
-|---|---|
-| **Claude Code** (terminal or desktop app) | Type `/plugin marketplace add Dhawansumit/creator-crew-instagram` then `/plugin install creator-crew-instagram@creator-crew-instagram` |
-| **Claude Code, the lazy way** | Paste `https://github.com/Dhawansumit/creator-crew-instagram` into Claude and say *"install these skills"* |
-| **Manual** | `git clone https://github.com/Dhawansumit/creator-crew-instagram.git` then copy everything in `skills/` into `~/.claude/skills/` |
+<p align="center"><img src="assets/steps.svg" width="100%" alt="Install, set up once, ask, you post"></p>
 
-**2. Set up once.** Type `/crew`. Claude asks two short rounds of questions (what you post about, who for,
-which language, your timezone, how many hours a week) and asks for 2 or 3 of your own posts so it learns how
-you sound. You only do this once: every skill reads the same profile.
+```
+/plugin marketplace add Dhawansumit/creator-crew-instagram
+```
 
-**3. Just ask.** Commands are optional. Plain sentences work:
+```
+/plugin install creator-crew-instagram@creator-crew-instagram
+```
+
+Then type **`/crew`** once. Claude asks what you post about, who it's for, your language and timezone,
+and asks for 2 or 3 of your own posts so it learns how you sound.
+
+<details>
+<summary><b>Other ways to install</b></summary>
+
+- **Paste and go:** paste `https://github.com/Dhawansumit/creator-crew-instagram` into Claude Code and say *"install these skills"*.
+- **Manual:** `git clone https://github.com/Dhawansumit/creator-crew-instagram.git`, then copy everything in `skills/` into `~/.claude/skills/`.
+
+</details>
+
+**Then just ask.** No commands to memorise:
 
 > *"write me a reel about how I cut my editing time in half"*
+>
+> *"plan my Instagram week, I have 4 hours"*
+>
+> *"turn this video transcript into 5 carousels"*
+>
+> *"reply to the comments on my last post"*
 
-Nothing is ever posted for you. The crew drafts, checks and plans. You post.
+## 🧑‍🤝‍🧑 Meet your crew
 
-## The 12 skills
+<p align="center"><img src="assets/crew.svg" width="100%" alt="The skills, grouped by job"></p>
 
-| Skill | What it does |
-|---|---|
-| `/insta-reel` | One idea into a Reel: three scored hooks, the spoken script, separate screen text, a timed beat sheet. |
-| `/insta-caption` | The caption, checked against the roughly 125 characters the feed shows before "more". |
-| `/insta-carousel` | Carousels: a first slide that makes people swipe, the slide text, then real 1080x1350 PNG files. |
-| `/insta-story` | A day of Stories: which sticker does which job, and how a Story opens a DM conversation. |
-| `/insta-trends` | Top Reels in your niche, sorted by how much each one outperformed that account's usual numbers. |
-| `/insta-plan` | The week, sized to your hours, exported as a calendar file with reminders. |
-| `/insta-profile` | Grades your profile out of 100, then fixes the weakest parts first. |
-| `/insta-comment` | Comments on other people's posts that add something. Never just a fire emoji. |
-| `/insta-replies` | Sorts the comments under your post and drafts replies, leads and questions first. |
-| `/insta-dm` | Keyword delivery, first messages, collab pitches and at most two follow-ups. |
-| `/insta-repurpose` | One video, podcast or article into a week of standalone posts. |
-| `/insta-review` | Reads your Instagram export and shows what beat your own median, and why. |
-| `/crew` | Shared home base: your profile, the polish pass, and which skill to use next. |
+<details>
+<summary><b>What every skill does</b></summary>
 
-## Checked by real tools, not vibes
+| | Skill | What it does |
+|---|---|---|
+| **Plan** | `/insta-plan` | The week, sized to your hours, exported as a calendar file with reminders. |
+| | `/insta-trends` | Top Reels in your niche, sorted by how much each beat that account's usual numbers. |
+| **Create** | `/insta-reel` | One idea into a Reel: three scored hooks, the spoken script, screen captions, a timed shot list. |
+| | `/insta-caption` | The caption, checked against the roughly 125 characters the feed shows before "more". |
+| | `/insta-carousel` | A first slide that makes people swipe, the slide text, then real 1080x1350 PNG files. |
+| | `/insta-story` | A day of Stories: which sticker does which job, and how a Story opens a conversation. |
+| | `/insta-repurpose` | One video, podcast or article into a week of standalone posts. |
+| **Engage** | `/insta-replies` | Sorts the comments under your post and drafts replies, leads and questions first. |
+| | `/insta-comment` | Comments on other people's posts that add something. Never just a fire emoji. |
+| | `/insta-dm` | Keyword delivery, first messages, collab pitches and at most two follow-ups. |
+| | `/insta-profile` | Grades your profile out of 100, then fixes the weakest parts first. |
+| **Measure** | `/insta-review` | Reads your Instagram export and shows what beat your own median, and why. |
+| **Home** | `/crew` | Your profile, the polish pass, and which skill to use next. |
 
-Every pack ships `crew.py`, one toolkit with 17 commands. It runs on plain Python 3.8+ with no installs,
-no network and no API keys. The skills call it for you, but you can run it yourself too.
+</details>
 
-Hooks are scored before you film, so you pick the strongest opening instead of guessing:
+## 🗣️ Sounds like you, not like AI
 
-```
-$ python3 skills/crew/bin/crew.py hook hooks.txt --platform reel
-HOOKS  Instagram Reel / short video   ranked
-->  73.6 OK      [Quiet Truth] Nobody warns you that your first 20 videos are practice.
-       weakest: STAKES
-    65.1 OK      [Clock Shrink] Editing one video took me 6 hours. Now it's 40 minutes.
-       weakest: FRONT
-    20.0 REWRITE [unclassified] Hey guys, today I want to talk about productivity tips.
-       weakest: FRONT
-```
+<p align="center"><img src="assets/polish.svg" width="100%" alt="Before and after: AI-sounding draft versus a human draft"></p>
 
-Every draft also passes through the **polish** step before you see it. It removes AI filler phrases and
-the hidden characters that keyboards never type. Unlike simple find-and-replace cleaners, it **keeps** the
-joiners that emoji such as family and flag sequences need, and the ones that Hindi, Bengali, Arabic and
-other scripts use inside words:
+Every draft goes through **polish** and **check** before you see it:
 
-```
-$ python3 skills/crew/bin/crew.py polish draft.txt --report
-We use solid tools, it's a big shift.
+- **Cuts the filler** that makes text sound generated ("leverage", "game-changer", "in today's fast-paced world"...).
+- **Fixes hidden characters** that keyboards never type, while **keeping** emoji sequences and the joiners that Hindi, Bengali, Arabic and other scripts need.
+- **Scores the result** from 0 to 100 and flags patterns that need a human touch, so the final version sounds like *you*.
 
-------------------------------------------------------------
-POLISH REPORT  (language: en)
-  hidden characters removed: 0
-  typography fixes: 3
-       1 x em dash
-       2 x curly single quote
-  word swaps: 4
-       1 x "in today's fast-paced world" -> '(cut)'
-       1 x 'game-changer' -> 'big shift'
-       1 x 'leverage' -> 'use'
-       1 x 'robust' -> 'solid'
-```
+## 🔁 How the crew works together
 
-## What makes Creator Crew different
+<p align="center"><img src="assets/crew-flow.svg" width="100%" alt="How the agents hand work to each other"></p>
 
-- **Set up once.** Your voice, language and timezone live in one profile that every skill reads.
-- **Any language.** Set it in your profile, or override per request (*"write this one in Spanish"*). Checks that
-  only make sense in English are skipped, and the report says so.
-- **Your week lands in your calendar.** Plans export to a `.ics` file with reminders for Google, Apple or Outlook calendars.
-- **Learns from your own numbers.** Import the analytics export from the app; the crew compares each post with
-  *your* median, not someone else's follower count, and links results to the hook formulas you used.
-- **Real files, not just text.** Carousels render to ready-to-upload 1080x1350 PNG slides. Plans render to a calendar file.
-- **Honest by design.** No invented numbers, results or testimonials. Missing proof shows up as `{{your number}}`.
-- **Tested.** `python3 -m unittest discover tests` runs the toolkit's test suite.
+## 💡 Why creators pick Creator Crew
 
-## Your data stays yours
+<table>
+<tr><td width="33%" valign="top"><h3>🎯 Hooks scored before you film</h3>Pick the strongest opening from real scores, not gut feel.</td><td width="33%" valign="top"><h3>⏱️ Scripts timed to your voice</h3>Every beat timed at your speaking pace, so it fits the Reel.</td><td width="33%" valign="top"><h3>🖼️ Carousels as real images</h3>Approve the words, get 1080x1350 PNGs ready to upload.</td></tr>
+<tr><td width="33%" valign="top"><h3>📅 Your week in your calendar</h3>Plans export to a calendar file with reminders.</td><td width="33%" valign="top"><h3>📈 Learns from your numbers</h3>Compares each post with your own median, not others' fame.</td><td width="33%" valign="top"><h3>🌍 Any language</h3>Write in yours, or switch per post: "this one in Spanish".</td></tr>
+</table>
 
-Everything the crew remembers lives in `~/.claude/creator/` on your own machine: your profile, a log of what you
-approved, your plan, trend notes and imported stats. Nothing is uploaded, and no social media login is ever needed.
+## 🔒 Your data stays yours
 
-## Tutorials
+Everything the crew remembers lives in `~/.claude/creator/` on **your** machine: your profile, what you approved,
+your plan and your stats. Nothing is uploaded. No social media login is ever needed.
 
-Video walkthroughs (installing, first setup, and each skill) are coming soon and will be linked here.
+## ❓ FAQ
 
-## FAQ
+<details>
+<summary><b>Does it post for me?</b></summary>
 
-**Does it post for me?** No. It never asks for your passwords. You stay in control of what goes out.
+No. It never asks for your passwords and never posts. It drafts, checks and plans. You stay in control.
+</details>
 
-**Do I need to know Python?** No. Claude runs the tools. You just talk to it.
+<details>
+<summary><b>Do I need to know how to code?</b></summary>
 
-**Windows?** Yes, anywhere Claude Code and Python 3.8+ run.
+No. Claude runs everything. You just talk to it in plain words.
+</details>
 
-**Can I change the word lists or hook formulas?** Yes. They are plain JSON in `skills/crew/data/`, and you can add
-your own words in `~/.claude/creator/lexicon-<language>.json` without touching the repo.
+<details>
+<summary><b>Does it work in my language?</b></summary>
 
-## License
+Yes. Set your language once in your profile, or ask for a different one on any request.
+Checks that only make sense in English are skipped automatically, and the report says so.
+</details>
 
-MIT. See [LICENSE](LICENSE).
+<details>
+<summary><b>Windows? Mac? Linux?</b></summary>
+
+All of them. Anywhere Claude Code and Python 3.8+ run. No installs, no API keys.
+</details>
+
+<details>
+<summary><b>Can I change the word lists or hook formulas?</b></summary>
+
+Yes. They are plain JSON files in `skills/crew/data/`. You can also add your own words in
+`~/.claude/creator/lexicon-<language>.json` without touching the repo.
+</details>
+
+## 🛠️ Under the hood
+
+The skills call `crew.py`, one toolkit with 17 commands on plain Python. Run `python3 skills/crew/bin/crew.py -h`
+to see them, and `python3 -m unittest discover tests` to run the test suite.
+
+## 📺 Tutorials
+
+Video walkthroughs are coming soon and will be linked here.
+
+<br>
+
+<p align="center"><sub>MIT licensed. See <a href="LICENSE">LICENSE</a>.</sub></p>

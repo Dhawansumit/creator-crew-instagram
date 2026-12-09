@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" role="img" aria-label="Creator Crew for Instagram: Your AI content team for Instagram.">
+<style>
+
+  svg { --bg:#ffffff; --panel:#f6f7fb; --ink:#171923; --muted:#5f6577; --line:#dfe2ea; --soft:#eef0f6; }
+  @media (prefers-color-scheme: dark) {
+    svg { --bg:#0d1117; --panel:#161b22; --ink:#e6edf3; --muted:#9aa3b2; --line:#30363d; --soft:#1c222b; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+.orb{animation:float 9s ease-in-out infinite} .orb2{animation:float 11s ease-in-out infinite reverse}@keyframes float{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-14px)}}.blink{animation:blink 1s steps(2) infinite}@keyframes blink{50%{opacity:0}}
+</style><defs>
+<linearGradient id="hg" x1="0" y1="0" x2="100%" y2="100%"><stop offset="0.00" stop-color="#f58529"/><stop offset="0.50" stop-color="#dd2a7b"/><stop offset="1.00" stop-color="#8134af"/></linearGradient>
+<linearGradient id="hgt" x1="0" y1="0" x2="100%" y2="0"><stop offset="0.00" stop-color="#f58529"/><stop offset="0.50" stop-color="#dd2a7b"/><stop offset="1.00" stop-color="#8134af"/></linearGradient>
+<radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect x="0" y="0" width="1280" height="440" rx="26"/></clipPath>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter></defs>
+<g clip-path="url(#card)">
+<rect width="1280" height="440" fill="#0c0d14"/>
+<g filter="url(#blur)">
+<circle class="orb" cx="1000" cy="70" r="200" fill="#f58529" opacity=".55"/>
+<circle class="orb2" cx="1190" cy="380" r="190" fill="#8134af" opacity=".6"/>
+<circle class="orb" cx="720" cy="440" r="160" fill="#dd2a7b" opacity=".4"/>
+</g>
+<rect x="64" y="58" width="326" height="34" rx="17" fill="#ffffff" fill-opacity=".08" stroke="#ffffff" stroke-opacity=".18"/>
+<rect x="80" y="66" width="18" height="18" rx="5.040000000000001" fill="none" stroke="url(#hgt)" stroke-width="1.6199999999999999"/><circle cx="89.0" cy="75.0" r="3.96" fill="none" stroke="url(#hgt)" stroke-width="1.6199999999999999"/><circle cx="93.68" cy="70.32" r="1.08" fill="url(#hgt)"/>
+<text x="108" y="81" font-size="13" font-weight="700" fill="#e8e9f2" letter-spacing="1.6">CLAUDE SKILLS  ·  FREE  ·  ANY LANGUAGE</text>
+<text x="62" y="170" font-size="76" font-weight="850" fill="#ffffff" letter-spacing="-2">Creator Crew</text>
+<text x="66" y="222" font-size="40" font-weight="750" fill="url(#hgt)">for Instagram</text>
+<text x="66" y="270" font-size="21" fill="#d9dbe6">Your AI content team for Instagram.</text>
+<text x="66" y="302" font-size="16" fill="#a7abbd">Plans the week. Writes Reels you can film in one take. Checks</text>
+<text x="66" y="326" font-size="16" fill="#a7abbd">every word. You just post.</text>
+<text x="66" y="388" font-size="34" font-weight="800" fill="#ffffff">12</text>
+<text x="66" y="410" font-size="13" fill="#a7abbd">skills</text>
+<text x="216" y="388" font-size="34" font-weight="800" fill="#ffffff">17</text>
+<text x="216" y="410" font-size="13" fill="#a7abbd">built-in tools</text>
+<text x="366" y="388" font-size="34" font-weight="800" fill="#ffffff">0</text>
+<text x="366" y="410" font-size="13" fill="#a7abbd">API keys</text>
+<rect x="900" y="34" width="250" height="372" rx="34" fill="#15161f" stroke="#ffffff" stroke-opacity=".22" stroke-width="2"/><rect x="985.0" y="46" width="80" height="16" rx="8" fill="#000"/>
+<rect x="914" y="74" width="222" height="318" rx="22" fill="url(#hg)" opacity=".9"/>
+<rect x="914" y="74" width="222" height="318" rx="22" fill="#0c0d14" opacity=".45"/>
+<text x="930" y="106" font-size="11" font-weight="700" fill="#fff" opacity=".8" letter-spacing="1.4">REEL SCRIPT</text>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.0600;0.1000;0.97;1"/><text x="930" y="125" font-size="9" font-weight="800" fill="#fff" opacity=".65" letter-spacing="1.2">HOOK</text><text x="930" y="140" font-size="13.5" font-weight="650" fill="#fff">Stop scrubbing your timeline.</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.1400;0.1800;0.97;1"/><text x="930" y="176" font-size="13.5" font-weight="650" fill="#fff">It costs you 5 hours a video.</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.2200;0.2600;0.97;1"/><text x="930" y="205" font-size="9" font-weight="800" fill="#fff" opacity=".65" letter-spacing="1.2">BODY</text><text x="930" y="220" font-size="13.5" font-weight="650" fill="#fff">Record in one take.</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.3000;0.3400;0.97;1"/><text x="930" y="256" font-size="13.5" font-weight="650" fill="#fff">Cut pauses from the transcript.</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.3800;0.4200;0.97;1"/><text x="930" y="285" font-size="9" font-weight="800" fill="#fff" opacity=".65" letter-spacing="1.2">PAYOFF</text><text x="930" y="300" font-size="13.5" font-weight="650" fill="#fff">6 hours became 40 minutes.</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.5000;0.5400;0.97;1"/><rect x="930" y="334" width="190" height="40" rx="12" fill="#fff"/><text x="946" y="360" font-size="15" font-weight="800" fill="#0c0d14">82 STRONG</text><text x="1104" y="360" font-size="12" font-weight="700" fill="#dd2a7b" text-anchor="end">hook score</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="10s" repeatCount="indefinite" values="0;0;1;1;0" keyTimes="0;0.6200;0.6600;0.97;1"/><rect x="750" y="330" width="132" height="34" rx="17" fill="#22c55e"/><text x="768" y="352" font-size="13" font-weight="800" fill="#05230f">✓ human 82</text></g>
+</g></svg>
