@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "creator-crew-instagram",
+  "description": "Creator Crew for Instagram",
+  "owner": {
+    "name": "Creator Crew",
+    "url": "https://github.com/Dhawansumit"
+  },
+  "plugins": [
+    {
+      "name": "creator-crew-instagram",
+      "description": "Twelve Claude skills plus the shared crew toolkit that run an Instagram account: scored Reel hooks and timed scripts, captions checked against the feed preview, carousels rendered to PNG, stories, a weekly plan exported to your calendar, profile scoring, comments, replies, DMs, repurposing, trend ranking and analytics reviews.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Dhawansumit/creator-crew-instagram"
+    }
+  ]
+}

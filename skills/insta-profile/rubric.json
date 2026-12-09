@@ -1,0 +1,114 @@
+{
+  "about": "Creator Crew Instagram profile rubric. Twelve checks, weights add up to 100. Score each check as full (1), partial (0.5) or missing (0), multiply by its weight, and add the points. Fix order: most points lost first; on a tie, the quicker fix first. Edit the weights if your niche needs it, as long as they still add up to 100.",
+  "bands": {"strong": 85, "solid": 65, "needs_work": 0},
+  "checks": [
+    {
+      "id": "thumbnail_photo",
+      "name": "Photo reads at thumbnail size",
+      "weight": 8,
+      "full": "A close, well-lit face (or a simple logo for a brand) that is still recognisable at the size it appears next to a comment.",
+      "partial": "Recognisable but busy, dark, or shot from far away.",
+      "missing": "Group shot, landscape, text-heavy logo, or no photo.",
+      "effort": "quick"
+    },
+    {
+      "id": "name_search",
+      "name": "Name field carries a search phrase",
+      "weight": 10,
+      "full": "The name field holds their name plus the plain words someone would search for, such as 'Mira | Pottery for beginners'.",
+      "partial": "A topic word is there but it is vague or a pun nobody searches.",
+      "missing": "Name only, or the handle repeated.",
+      "effort": "quick"
+    },
+    {
+      "id": "handle_ease",
+      "name": "Handle is easy to say and find",
+      "weight": 5,
+      "full": "Short, spellable after hearing it once, and the same or close on their other platforms.",
+      "partial": "Works but has extra underscores, numbers or a spelling people will get wrong.",
+      "missing": "Hard to spell, unrelated to the person or topic, or full of digits.",
+      "effort": "slow"
+    },
+    {
+      "id": "bio_audience",
+      "name": "Bio names who it is for",
+      "weight": 10,
+      "full": "A visitor can tell in one read whether this account is meant for them.",
+      "partial": "The audience is implied but broad ('everyone who loves food').",
+      "missing": "The bio talks only about the creator.",
+      "effort": "quick"
+    },
+    {
+      "id": "bio_payoff",
+      "name": "Bio says what following gets you",
+      "weight": 10,
+      "full": "A concrete payoff: what they will learn, see or be able to do.",
+      "partial": "A topic list without a payoff.",
+      "missing": "A motto, a quote, or a list of roles.",
+      "effort": "quick"
+    },
+    {
+      "id": "bio_proof",
+      "name": "One real reason to believe",
+      "weight": 8,
+      "full": "One true credential, result or number the user can stand behind.",
+      "partial": "A credential that does not relate to the promise.",
+      "missing": "No proof, or vague claims like 'expert' with nothing behind them.",
+      "effort": "quick"
+    },
+    {
+      "id": "bio_next_step",
+      "name": "One clear next step",
+      "weight": 8,
+      "full": "The last bio line tells a visitor what to do: tap the link for X, or DM a word for Y.",
+      "partial": "A next step exists but competes with others.",
+      "missing": "No next step.",
+      "effort": "quick"
+    },
+    {
+      "id": "link_destination",
+      "name": "Link goes somewhere useful",
+      "weight": 10,
+      "full": "The link works on a phone, leads to one focused page, and matches what the bio promises.",
+      "partial": "Works, but lands on a cluttered page or a homepage unrelated to the bio's next step.",
+      "missing": "No link, or a broken one.",
+      "effort": "medium"
+    },
+    {
+      "id": "highlight_menu",
+      "name": "Highlights work like a menu",
+      "weight": 8,
+      "full": "Three to six highlights with plain names, one of them a 'start here' that explains who they are and what they offer.",
+      "partial": "Highlights exist but are named vaguely, outdated, or too many to scan.",
+      "missing": "No highlights.",
+      "effort": "medium"
+    },
+    {
+      "id": "pinned_jobs",
+      "name": "Pinned posts do a job each",
+      "weight": 10,
+      "full": "Up to three pinned posts: one that shows their best work, one that tells their story or point of view, one that leads to the offer or freebie.",
+      "partial": "Something is pinned but it is old, weak, or three posts doing the same job.",
+      "missing": "Nothing pinned.",
+      "effort": "quick"
+    },
+    {
+      "id": "grid_on_promise",
+      "name": "Recent grid matches the promise",
+      "weight": 8,
+      "full": "Most of the last nine posts are clearly about the topic the bio promises, with readable covers.",
+      "partial": "Half on topic, or covers that hide what each post is about.",
+      "missing": "The grid tells a different story from the bio.",
+      "effort": "slow"
+    },
+    {
+      "id": "account_setup",
+      "name": "Account type and contact options fit",
+      "weight": 5,
+      "full": "A professional (creator or business) account with a fitting category, and contact options only if they want enquiries.",
+      "partial": "Professional account with a category that does not match the content.",
+      "missing": "Personal account, so no insights and no category.",
+      "effort": "quick"
+    }
+  ]
+}
