@@ -17,8 +17,8 @@ the widest margin, the formulas behind them, and a saved trend file at
 `~/.claude/creator/trends/instagram.md` that `insta-reel`, `insta-carousel`
 and `insta-plan` read automatically.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one).
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found).
 
 ## 1. Load the creator
 

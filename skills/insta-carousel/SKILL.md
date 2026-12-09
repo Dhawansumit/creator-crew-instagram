@@ -14,8 +14,8 @@ description: >-
 **You get:** approved slide copy and the finished slide images, sized for the
 feed and branded from the profile, plus a pointer to the caption.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one).
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found).
 
 ## 1. Load the creator
 

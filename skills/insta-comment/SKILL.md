@@ -15,8 +15,8 @@ description: >-
 move, short enough to read in the comment thread and specific enough that the
 author can tell it was written for them.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one).
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found).
 
 ## 1. Load the creator
 

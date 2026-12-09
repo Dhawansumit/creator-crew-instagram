@@ -1,7 +1,7 @@
 {
   "name": "creator-crew-instagram",
-  "description": "Twelve Claude skills plus the shared crew toolkit that run an Instagram account: scored Reel hooks and timed scripts, captions checked against the feed preview, carousels rendered to PNG, stories, a weekly plan exported to your calendar, profile scoring, comments, replies, DMs, repurposing, trend ranking and analytics reviews.",
-  "version": "1.0.0",
+  "description": "Thirteen Claude skills plus the shared crew toolkit that run an Instagram account: niche finder, scored Reel hooks and timed scripts, captions checked against the feed preview, carousels rendered to PNG, Stories, a weekly plan exported to your calendar, profile scoring, comments, replies, DMs, repurposing, trend ranking and analytics reviews.",
+  "version": "1.1.0",
   "author": {
     "name": "Creator Crew",
     "url": "https://github.com/Dhawansumit"
@@ -10,16 +10,15 @@
   "repository": "https://github.com/Dhawansumit/creator-crew-instagram",
   "license": "MIT",
   "keywords": [
-    "instagram",
-    "reels",
     "carousel",
-    "captions",
     "claude",
     "claude-skills",
-    "creator",
     "content",
-    "social-media",
+    "creator",
     "humanizer",
-    "multilingual"
+    "instagram",
+    "multilingual",
+    "reels",
+    "social-media"
   ]
 }

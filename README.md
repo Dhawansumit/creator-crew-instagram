@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/tests-passing-22c55e" alt="Tests passing">
 </p>
 
-<p align="center"><b>12 Claude skills that plan, write, check and improve your Instagram content.<br>
+<p align="center"><b>13 Claude skills that plan, write, check and improve your Instagram content.<br>
 In your voice. In your language. You approve everything, you post.</b></p>
 
 <br>
@@ -52,6 +52,8 @@ and asks for 2 or 3 of your own posts so it learns how you sound.
 
 **Then just ask.** No commands to memorise:
 
+> *"help me pick a niche for my Instagram"*
+>
 > *"write me a reel about how I cut my editing time in half"*
 >
 > *"plan my Instagram week, I have 4 hours"*
@@ -59,6 +61,12 @@ and asks for 2 or 3 of your own posts so it learns how you sound.
 > *"turn this video transcript into 5 carousels"*
 >
 > *"reply to the comments on my last post"*
+
+## 🎬 Want the finished Reel?
+
+Approve a script here, then say *"make the video"*. **[Creator Crew Video](https://github.com/Dhawansumit/creator-crew-video)**,
+a separate free skill, picks the script up and renders it on your computer: natural voice, captions that pop as
+you speak, background, thumbnail, every format at once.
 
 ## 🧑‍🤝‍🧑 Meet your crew
 
@@ -69,7 +77,8 @@ and asks for 2 or 3 of your own posts so it learns how you sound.
 
 | | Skill | What it does |
 |---|---|---|
-| **Plan** | `/insta-plan` | The week, sized to your hours, exported as a calendar file with reminders. |
+| **Plan** | `/insta-niche` | Not sure what to post about? Three to five niche options checked against real Reels, one recommendation, ten first ideas. |
+| | `/insta-plan` | The week, sized to your hours, exported as a calendar file with reminders. |
 | | `/insta-trends` | Top Reels in your niche, sorted by how much each beat that account's usual numbers. |
 | **Create** | `/insta-reel` | One idea into a Reel: three scored hooks, the spoken script, screen captions, a timed shot list. |
 | | `/insta-caption` | The caption, checked against the roughly 125 characters the feed shows before "more". |
@@ -102,9 +111,20 @@ Every draft goes through **polish** and **check** before you see it:
 ## 💡 Why creators pick Creator Crew
 
 <table>
-<tr><td width="33%" valign="top"><h3>🎯 Hooks scored before you film</h3>Pick the strongest opening from real scores, not gut feel.</td><td width="33%" valign="top"><h3>⏱️ Scripts timed to your voice</h3>Every beat timed at your speaking pace, so it fits the Reel.</td><td width="33%" valign="top"><h3>🖼️ Carousels as real images</h3>Approve the words, get 1080x1350 PNGs ready to upload.</td></tr>
+<tr><td width="33%" valign="top"><h3>🖼️ Carousels as real images</h3>Approve the words, get 1080x1350 PNGs ready to upload.</td><td width="33%" valign="top"><h3>🎯 Hooks scored before you film</h3>Pick the strongest opening from real scores, not gut feel.</td><td width="33%" valign="top"><h3>🧭 Finds your niche</h3>Options checked against Reels that are outperforming right now.</td></tr>
 <tr><td width="33%" valign="top"><h3>📅 Your week in your calendar</h3>Plans export to a calendar file with reminders.</td><td width="33%" valign="top"><h3>📈 Learns from your numbers</h3>Compares each post with your own median, not others' fame.</td><td width="33%" valign="top"><h3>🌍 Any language</h3>Write in yours, or switch per post: "this one in Spanish".</td></tr>
 </table>
+
+## 🖥️ Where it works
+
+| Where | Works? |
+|---|---|
+| **Claude Code** in the terminal, the Claude desktop app (Code tab), VS Code or JetBrains, on **Windows, Mac or Linux** | ✅ Everything, including your saved profile |
+| **Claude Code on the web** (claude.ai/code) | ⚠️ Add the plugin from your claude.ai plugin settings. Writing and checks work; your profile is not kept on your computer |
+| **Claude chat** in the browser or desktop app (upload skills as a ZIP) | ⚠️ Writing and checks work; your profile is not remembered between chats |
+| **Phone apps** | ❌ Not supported for setup |
+
+<sub>Windows: Claude Code runs natively; installing Git for Windows is recommended. Python 3.8+ is needed for the built-in checks.</sub>
 
 ## 🔒 Your data stays yours
 
@@ -147,7 +167,7 @@ Yes. They are plain JSON files in `skills/crew/data/`. You can also add your own
 
 ## 🛠️ Under the hood
 
-The skills call `crew.py`, one toolkit with 17 commands on plain Python. Run `python3 skills/crew/bin/crew.py -h`
+The skills call `crew.py`, one toolkit with 18 commands on plain Python. Run `python3 skills/crew/bin/crew.py -h`
 to see them, and `python3 -m unittest discover tests` to run the test suite.
 
 ## 📺 Tutorials

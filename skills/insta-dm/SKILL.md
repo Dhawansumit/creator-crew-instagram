@@ -17,8 +17,8 @@ person, plus an up-to-date tracker at
 `~/.claude/creator/instagram/dm-threads.md` that says who is waiting and who
 is done.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one).
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found).
 
 ## 1. Load the creator and the threads
 

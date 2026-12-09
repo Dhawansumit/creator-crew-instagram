@@ -15,8 +15,8 @@ description: >-
 rewritten name field, bio, highlight list and pinned post plan, in the order
 that wins back the most points for the least work.
 
-Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next
-to this one). Rubric: `rubric.json` in this folder.
+Toolkit: `python3 ../crew/bin/crew.py <command>` (the `crew` folder sits next to
+this one; on Windows, use `py` instead of `python3` if `python3` is not found). Rubric: `rubric.json` in this folder.
 
 ## 1. Load the creator
 

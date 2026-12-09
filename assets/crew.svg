@@ -12,15 +12,19 @@
 </defs>
 <rect x="18.0" y="22" width="297.5" height="6" rx="3" fill="url(#cg)"/>
 <text class="g" x="18.0" y="62" fill="#dd2a7b">PLAN</text>
-<text x="315.5" y="62" font-size="12" fill="var(--muted)" text-anchor="end">2</text>
+<text x="315.5" y="62" font-size="12" fill="var(--muted)" text-anchor="end">3</text>
 <rect class="card" x="18.0" y="80" width="297.5" height="70" rx="14"/>
 <rect class="shine" style="animation-delay:0.0s" x="18.0" y="80" width="4" height="70" rx="2" fill="url(#cg)"/>
-<text class="n" x="36.0" y="110">/insta-plan</text>
-<text class="d" x="36.0" y="132">your week + calendar</text>
+<text class="n" x="36.0" y="110">/insta-niche</text>
+<text class="d" x="36.0" y="132">find what to post about</text>
 <rect class="card" x="18.0" y="164" width="297.5" height="70" rx="14"/>
 <rect class="shine" style="animation-delay:0.6s" x="18.0" y="164" width="4" height="70" rx="2" fill="url(#cg)"/>
-<text class="n" x="36.0" y="194">/insta-trends</text>
-<text class="d" x="36.0" y="216">what wins in your niche</text>
+<text class="n" x="36.0" y="194">/insta-plan</text>
+<text class="d" x="36.0" y="216">your week + calendar</text>
+<rect class="card" x="18.0" y="248" width="297.5" height="70" rx="14"/>
+<rect class="shine" style="animation-delay:1.2s" x="18.0" y="248" width="4" height="70" rx="2" fill="url(#cg)"/>
+<text class="n" x="36.0" y="278">/insta-trends</text>
+<text class="d" x="36.0" y="300">what wins in your niche</text>
 <rect x="333.5" y="22" width="297.5" height="6" rx="3" fill="url(#cg)"/>
 <text class="g" x="333.5" y="62" fill="#dd2a7b">CREATE</text>
 <text x="631.0" y="62" font-size="12" fill="var(--muted)" text-anchor="end">5</text>
