@@ -31,6 +31,17 @@ In your voice. In your language. You approve everything, you post.</b></p>
 
 <p align="center"><img src="assets/steps.svg" width="100%" alt="Install, set up once, ask, you post"></p>
 
+**🖥️ In the Claude desktop app**
+
+1. Copy this page's address: `https://github.com/Dhawansumit/creator-crew-instagram`
+2. In Claude, open **Plugins** → **Add** → **Add marketplace**
+3. Paste the address and click **Sync**
+4. Click **Install** next to *Creator crew instagram*
+
+> Typing `/plugin` in a normal chat does not work. Use the Plugins screen, or the Code tab below.
+
+**⌨️ In Claude Code** (the terminal, or the Code tab in the desktop app)
+
 ```
 /plugin marketplace add Dhawansumit/creator-crew-instagram
 ```
